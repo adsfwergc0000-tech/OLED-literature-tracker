@@ -1,6 +1,6 @@
-# OLED / TADF Daily Literature Tracker — 2026-12-01
+# OLED / TADF Daily Literature Tracker — 2026-12-02
 
-- **New candidate records across sources:** 0
+- **New candidate records across sources:** 1
 - **Papers passing keyword filter:** 0
 - **Sources:** Semantic Scholar, Crossref, arXiv
 - **Cost:** $0 (no paid API / no LLM)
