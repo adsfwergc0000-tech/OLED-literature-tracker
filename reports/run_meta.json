@@ -3,7 +3,7 @@
   "report_path": "reports/2026-12-08.md",
   "csv_path": "reports/2026-12-08.csv",
   "new_candidate_count": 1,
-  "kept_count": 1,
+  "kept_count": 0,
   "create_github_issue": true,
   "issue_body_path": "reports/issue_body.md"
 }
