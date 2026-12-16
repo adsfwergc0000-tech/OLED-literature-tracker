@@ -1,4 +1,4 @@
-# OLED / TADF Daily Literature Tracker — 2026-12-15
+# OLED / TADF Daily Literature Tracker — 2026-12-16
 
 - **New candidate records across sources:** 0
 - **Papers passing keyword filter:** 0
