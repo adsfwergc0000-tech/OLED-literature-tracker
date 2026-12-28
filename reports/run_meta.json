@@ -1,9 +1,9 @@
 {
-  "run_day": "2026-12-27",
-  "report_path": "reports/2026-12-27.md",
-  "csv_path": "reports/2026-12-27.csv",
-  "new_candidate_count": 1,
-  "kept_count": 1,
+  "run_day": "2026-12-28",
+  "report_path": "reports/2026-12-28.md",
+  "csv_path": "reports/2026-12-28.csv",
+  "new_candidate_count": 0,
+  "kept_count": 0,
   "create_github_issue": true,
   "issue_body_path": "reports/issue_body.md"
 }
